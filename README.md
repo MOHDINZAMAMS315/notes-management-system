@@ -1,4 +1,4 @@
-# Notes Management System
+)# Notes Management System
 
 A backend-only Notes Management System built using **Node.js, Express.js, and MongoDB**. This project provides RESTful APIs for managing personal notes securely.
 
@@ -131,6 +131,5 @@ All note endpoints require a valid JWT Bearer token.
 
 ## Author
 
-**Shubham Kumar**
-
+*MohdInzamam*
 GitHub: [MOHDINZAMAMS315](https://github.com/MOHDINZAMAMS315)
